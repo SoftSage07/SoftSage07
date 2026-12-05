@@ -4,7 +4,7 @@
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=2DD4BF&center=true&vCenter=true&width=600&lines=Measuring+what+models+say+vs.+what+they+do;Gen+AI+Research+Intern+%40+MacroedTech;AI+Safety+Research+Intern+%40+ACM;B.Tech+ECE+(AI)+%40+IGDTUW%2C+Delhi" alt="Typing SVG"/></a>
 
-<p><a href="https://www.linkedin.com/in/harshprabha-30b87b376/"><img src="https://img.shields.io/badge/LinkedIn-0F766E?style=for-the-badge&logo=linkedin&logoColor=F0FFF0"/></a>&nbsp;<a href="mailto:harshprabha95@gmail.com"><img src="https://img.shields.io/badge/Email-0D9488?style=for-the-badge&logo=gmail&logoColor=F0FFF0"/></a>&nbsp;<a href="https://github.com/SoftSage07/Portfolio"><img src="https://img.shields.io/badge/Portfolio-14B8A6?style=for-the-badge&logo=vercel&logoColor=07211F"/></a></p>
+<p><a href="https://www.linkedin.com/in/harshprabha-30b87b376/"><img src="https://img.shields.io/badge/LinkedIn-0F766E?style=for-the-badge&logo=linkedin&logoColor=F0FFF0"/></a>&nbsp;<a href="mailto:harshprabha95@gmail.com"><img src="https://img.shields.io/badge/Email-0D9488?style=for-the-badge&logo=gmail&logoColor=F0FFF0"/></a>&nbsp;<a href="https://softsage07.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-14B8A6?style=for-the-badge&logo=vercel&logoColor=07211F"/></a></p>
 
 </div>
 
