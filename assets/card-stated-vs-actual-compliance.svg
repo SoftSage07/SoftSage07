@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="150" viewBox="0 0 410 150">
+  <style>
+    .card { opacity:0; animation: in .7s ease-out 0.00s forwards; }
+    .title { font-family:'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif; font-size:17px; font-weight:700; fill:#2DD4BF; }
+    .desc { font-family:'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif; font-size:13px; fill:#F0FFF0; }
+    .meta { font-family:'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif; font-size:12px; fill:#94A3A3; }
+    .shine { animation: sweep 5s ease-in-out 1.00s infinite; }
+    @keyframes in { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:none; } }
+    @keyframes sweep { 0% { transform:translateX(-160px); } 35%,100% { transform:translateX(570px); } }
+  </style>
+  <defs>
+    <linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#2DD4BF" stop-opacity="0"/><stop offset=".5" stop-color="#2DD4BF" stop-opacity=".12"/><stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/></linearGradient>
+    <clipPath id="c"><rect x="1" y="1" width="408" height="148" rx="12"/></clipPath>
+  </defs>
+  <g class="card">
+    <rect x="1" y="1" width="408" height="148" rx="12" fill="#0B2B28" stroke="#134E4A" stroke-width="1.5"/>
+    <g clip-path="url(#c)"><rect class="shine" x="0" y="0" width="140" height="150" fill="url(#s)"/></g>
+    <rect x="1" y="18" width="3" height="26" rx="1.5" fill="#2DD4BF"/>
+    <text x="22" y="38" class="title">Stated vs Actual Compliance</text>
+    <text x="22" y="66" class="desc"><tspan x="22" dy="0">Measures the gap between what an LLM agent says it</tspan><tspan x="22" dy="19">will do and what its tool calls actually do.</tspan></text>
+    <circle cx="28" cy="128" r="5" fill="#3572A5"/>
+    <text x="40" y="132" class="meta">Python   ★ 0   ⑂ 0</text>
+  </g>
+</svg>

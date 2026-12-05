@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="150" viewBox="0 0 840 150">
+  <style>
+    .num { font-family:'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif; font-size:34px; font-weight:700; fill:#F0FFF0; text-anchor:middle; }
+    .lbl { font-family:'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif; font-size:13px; fill:#94A3A3; text-anchor:middle; letter-spacing:.06em; text-transform:uppercase; }
+    .stat { opacity:0; animation: up .7s ease-out forwards; }
+    .bar { fill:#2DD4BF; transform-box:fill-box; transform-origin:center; transform:scaleX(0); animation: grow .6s ease-out forwards; }
+    .glow { animation: pulse 4s ease-in-out infinite; }
+    @keyframes up { from { opacity:0; transform:translateY(12px); } to { opacity:1; transform:none; } }
+    @keyframes grow { to { transform:scaleX(1); } }
+    @keyframes pulse { 0%,100% { stroke-opacity:.35; } 50% { stroke-opacity:1; } }
+  </style>
+  <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#2DD4BF"/></linearGradient></defs>
+  <rect x="1" y="1" width="838" height="148" rx="14" fill="#07211F" stroke="url(#g)" stroke-width="1.5" class="glow"/>
+
+  <g class="stat" style="animation-delay:0.25s">
+    <text x="105" y="72" class="num">158</text>
+    <text x="105" y="100" class="lbl">Contributions · 1 yr</text>
+    <rect x="83" y="114" width="44" height="3" rx="1.5" class="bar" style="animation-delay:0.55s"/>
+  </g>
+  <g class="stat" style="animation-delay:0.43s">
+    <text x="315" y="72" class="num">2</text>
+    <text x="315" y="100" class="lbl">PRs merged</text>
+    <rect x="293" y="114" width="44" height="3" rx="1.5" class="bar" style="animation-delay:0.73s"/>
+  </g>  <line x1="210" y1="40" x2="210" y2="112" stroke="#134E4A"/>
+  <g class="stat" style="animation-delay:0.61s">
+    <text x="525" y="72" class="num">4</text>
+    <text x="525" y="100" class="lbl">PRs opened</text>
+    <rect x="503" y="114" width="44" height="3" rx="1.5" class="bar" style="animation-delay:0.91s"/>
+  </g>  <line x1="420" y1="40" x2="420" y2="112" stroke="#134E4A"/>
+  <g class="stat" style="animation-delay:0.79s">
+    <text x="735" y="72" class="num">27</text>
+    <text x="735" y="100" class="lbl">Public repos</text>
+    <rect x="713" y="114" width="44" height="3" rx="1.5" class="bar" style="animation-delay:1.09s"/>
+  </g>  <line x1="630" y1="40" x2="630" y2="112" stroke="#134E4A"/>
+</svg>
