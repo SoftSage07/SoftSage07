@@ -19,6 +19,7 @@ I build **evaluation infrastructure for LLM safety**: harnesses that catch the g
 <a href="https://github.com/SoftSage07/does-reasoning-help"><img src="assets/card-does-reasoning-help.svg" width="49%"/></a>
 <a href="https://github.com/SoftSage07/alignment_faking_dataset"><img src="assets/card-alignment_faking_dataset.svg" width="49%"/></a>
 <a href="https://github.com/SoftSage07/EquiSense"><img src="assets/card-equisense.svg" width="49%"/></a>
+<a href="https://github.com/SoftSage07/Rejection_feedback"><img src="assets/card-rejection_feedback.svg" width="49%"/></a>
 </p>
 
 ## ✦ Merged into open source

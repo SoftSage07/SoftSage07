@@ -20,6 +20,7 @@ FEATURED = {
     "does-reasoning-help": "Controlled study of chain-of-thought on financial sentiment: +27.7 pp accuracy over zero-shot.",
     "EquiSense": "Real-time market signal from multi-source news with FinBERT and a reliability index.",
     "alignment_faking_dataset": "Do models refuse differently when an oversight signal is injected mid-conversation? A 4-condition pilot.",
+    "Rejection_feedback": "TARA project: does telling an agent its output was rejected help it slip past a safety monitor?",
 }
 
 BG, CARD, LINE, ACCENT, ACCENT2, TEXT, MUTED = (
